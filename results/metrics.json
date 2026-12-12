@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Ours (HOG + SVM, hard negatives)",
+    "average_precision": 0.5179,
+    "log_average_miss_rate": 0.724,
+    "recall_at_0.1_fppi": 0.2241,
+    "recall_at_1_fppi": 0.5517,
+    "operating_threshold": 0.0,
+    "precision_at_threshold": 0.8,
+    "recall_at_threshold": 0.3448,
+    "seconds_per_image": 0.522
+  },
+  {
+    "name": "Ours (no hard negative mining)",
+    "average_precision": 0.3167,
+    "log_average_miss_rate": 0.8688,
+    "recall_at_0.1_fppi": 0.1293,
+    "recall_at_1_fppi": 0.3362,
+    "operating_threshold": 0.0,
+    "precision_at_threshold": 0.067,
+    "recall_at_threshold": 0.7586,
+    "seconds_per_image": 0.512
+  },
+  {
+    "name": "OpenCV pretrained HOG (INRIA)",
+    "average_precision": 0.4827,
+    "log_average_miss_rate": 0.7473,
+    "recall_at_0.1_fppi": 0.1552,
+    "recall_at_1_fppi": 0.4914,
+    "operating_threshold": 0.0,
+    "precision_at_threshold": 0.2655,
+    "recall_at_threshold": 0.6638,
+    "seconds_per_image": 0.035
+  }
+]

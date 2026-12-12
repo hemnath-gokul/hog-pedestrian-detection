@@ -1,0 +1,34 @@
+{
+  "C": 0.01,
+  "cv_average_precision": {
+    "0.001": 0.9783629639346085,
+    "0.01": 0.9843107448208166,
+    "0.1": 0.9798175721361222,
+    "1.0": 0.9770494289088774
+  },
+  "mining": [
+    {
+      "round": 0,
+      "positives": 614,
+      "negatives": 2185
+    },
+    {
+      "round": 1,
+      "hard_negatives_found": 3570,
+      "negatives": 5755
+    },
+    {
+      "round": 2,
+      "hard_negatives_found": 2466,
+      "negatives": 8221
+    },
+    {
+      "round": 3,
+      "hard_negatives_found": 1,
+      "negatives": 8222
+    }
+  ],
+  "train_images": 119,
+  "person_aspect": 0.3830638825893402,
+  "train_seconds": 249.3
+}
